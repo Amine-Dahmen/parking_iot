@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nMf8u2YZOLo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\amine\\OneDrive\\Documents\\ParkingIoT\\CapteurSimule\\CapteurSimule.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amine\\.nuget\\packages\\mqttnet\\4.3.3.952\\mqttnet.4.3.3.952.nupkg.sha512"
+  ],
+  "logs": []
+}

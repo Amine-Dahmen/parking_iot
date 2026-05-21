@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "yV3zFwU4/mo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\amine\\OneDrive\\Documents\\hafedh bok\\wetransfer_parkingiot_2026-05-20_2349\\ParkingIoT\\ServiceNotifications\\ServiceNotifications.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amine\\.nuget\\packages\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}

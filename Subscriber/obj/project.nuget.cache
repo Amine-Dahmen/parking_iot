@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "rbDAU2KVtVk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\amine\\OneDrive\\Documents\\hafedh bok\\wetransfer_parkingiot_2026-05-20_2349\\ParkingIoT\\Subscriber\\Subscriber.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amine\\.nuget\\packages\\mqttnet\\4.3.3.952\\mqttnet.4.3.3.952.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Subscriber depends on MQTTnet (>= 4.3.3.95) but MQTTnet 4.3.3.95 was not found. MQTTnet 4.3.3.952 was resolved instead.",
+      "projectPath": "C:\\Users\\amine\\OneDrive\\Documents\\hafedh bok\\wetransfer_parkingiot_2026-05-20_2349\\ParkingIoT\\Subscriber\\Subscriber.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\amine\\OneDrive\\Documents\\hafedh bok\\wetransfer_parkingiot_2026-05-20_2349\\ParkingIoT\\Subscriber\\Subscriber.csproj",
+      "libraryId": "MQTTnet",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
